@@ -125,8 +125,15 @@ MIT. See [LICENSE](LICENSE).
 <!-- PORTFOLIO_STACK_START -->
 ## Part of the Proof-Carrying Agents stack
 
-- [journey-gate](https://github.com/MarkLernReBar/journey-gate): zero-LLM pytest journey verification with AST verdict linting, 4-state verdict algebra, and a 7-layer live-portal safety kit.
-- [arch-check](https://github.com/MarkLernReBar/arch-check): zero-LLM AST import tier boundaries, repo-verified architecture claims, and silent-exception ratchets.
-- [bb-change-gate](https://github.com/MarkLernReBar/bb-change-gate): zero-LLM `flock`-locked SHA-256 change gate that skips unchanged cron ticks and latches deterministic failures.
-- [agent-behavior-eval](https://github.com/MarkLernReBar/agent-behavior-eval): paired A/B workspace isolation with negative-control verification and null-replay sequential calibration.
+This repository belongs to **Layer 5. Agentic software governance and CI security** in Mark Lerner's open-source [Proof-Carrying Agents portfolio](https://github.com/MarkLernReBar). Every repository replaces prompt guesswork with a mechanical check you can verify offline.
+
+| Repository | Mechanical guarantee |
+| --- | --- |
+| [phactory](https://github.com/MarkLernReBar/phactory) | Git-native agent ownership policy compiler, HTML simulation, and SHA-256 review packets |
+| [arch-check](https://github.com/MarkLernReBar/arch-check) | Executable AST tier boundaries, claim-verified YAML docs, and silent-exception baselines |
+| **proof-closure-pin** (this repo) | Stdlib AST import-closure test caching and adversarial PR eval-tamper pinning |
+| [pg-rls-shield](https://github.com/MarkLernReBar/pg-rls-shield) | Pre-cutover PostgreSQL RLS SQL tripwire, AST Celery census, and multi-DB routing gates |
+| [devflow-agent-factory](https://github.com/MarkLernReBar/devflow-agent-factory) | Multi-IDE agent pack projector (Cursor, Claude, Codex, OpenCode) and YAML model router |
+
+Explore all 6 layers and the complete architecture map on the [MarkLernReBar profile](https://github.com/MarkLernReBar).
 <!-- PORTFOLIO_STACK_END -->
